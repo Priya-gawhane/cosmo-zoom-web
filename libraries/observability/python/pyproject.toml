@@ -1,0 +1,77 @@
+# =============================================================================
+# Cosmos Observability SDK
+#
+# Python package configuration for the reference implementation of the
+# Cosmos Observability SDK.
+#
+# Responsibilities
+# ----------------
+# - Define package metadata.
+# - Configure the build backend.
+# - Declare runtime dependencies.
+#
+# Does NOT
+# --------
+# - Configure development tooling.
+# - Configure testing.
+# - Configure documentation generation.
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# Build System
+# -----------------------------------------------------------------------------
+
+[build-system]
+requires = ["hatchling>=1.27.0"]
+build-backend = "hatchling.build"
+
+# -----------------------------------------------------------------------------
+# Package Metadata
+# -----------------------------------------------------------------------------
+
+[project]
+name = "cosmos-observability"
+version = "0.1.0"
+
+description = "Reference Python implementation of the Cosmos Observability SDK."
+
+readme = "README.md"
+
+requires-python = ">=3.13"
+
+license = { text = "MIT" }
+
+authors = [
+    { name = "Cosmos Project" }
+]
+
+keywords = [
+    "cosmos",
+    "observability",
+    "events",
+    "logging",
+    "telemetry",
+]
+
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.13",
+    "Operating System :: OS Independent",
+]
+
+dependencies = [
+    "loguru>=0.7.3",
+    "pydantic>=2.11.7",
+    "pydantic-settings>=2.11.0",
+]
+
+# -----------------------------------------------------------------------------
+# Wheel Configuration
+# -----------------------------------------------------------------------------
+
+[tool.hatch.build.targets.wheel]
+packages = [
+    "src/cosmos_observability",
+]

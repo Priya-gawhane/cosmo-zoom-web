@@ -1,0 +1,41 @@
+# ============================================================
+# Explorer Application
+# ============================================================
+
+# Dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# Coverage
+coverage/
+
+# Production builds
+build/
+
+# TypeScript
+*.tsbuildinfo
+
+# Environment
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Deployment
+.vercel/
+
+# Package manager logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS
+.DS_Store
+
+# Certificates
+*.pem
